@@ -1325,3 +1325,13 @@ for i in range (n):
      for j in range (2*(n-i)-1):
          print("*", end="")
      print()
+
+a = 0
+b = []
+
+nums = [1,2,3]
+
+for i in nums:
+    a = a + i
+    b.append(a)
+print(b)
