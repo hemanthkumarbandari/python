@@ -1278,7 +1278,11 @@ for i in range (n):
 
 n = 10
 
-for i in range (n):
-    for j in range (i+1):
-        print("*", end="")
+for i in range (2*n):
+    if i<n:
+         for j in range (i+1):
+             print("*", end="")
+    else:
+        for j in range (i+1):
+            print("*", end="")
     print()
