@@ -1335,3 +1335,18 @@ for i in nums:
     a = a + i
     b.append(a)
 print(b)
+
+# Basic Python OOP example
+
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def display(self):
+        print("Name:", self.name)
+        print("Age:", self.age)
+
+
+s1 = Student("Hemanth", 22)
+s1.display()
