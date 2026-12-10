@@ -1423,3 +1423,16 @@ class BankAccount:
 
 acc1 = BankAccount("Hemanth", 5000)
 acc1.deposit(1500)
+
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def display(self):
+        print("Name:", self.name)
+        print("Age:", self.age)
+
+
+s1 = Student("Hemanth", 21)
+s1.display()
