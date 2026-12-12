@@ -365,3 +365,12 @@ num = int(input("Enter a number: "))
 result = isPalindrome(num)
 
 print(result)
+
+num = 121
+
+reverse = int(str(num)[::-1])
+
+if num == reverse:
+    print("Pal")
+else:
+    print("Pal")
