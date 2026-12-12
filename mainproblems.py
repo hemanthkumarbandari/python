@@ -193,7 +193,7 @@ for i in s:
 
 print("Occurrences:", count)
 """
-
+"""
 s = input("Enter a string: ")
 
 reverse = ""
@@ -343,3 +343,25 @@ for num in numbers:
 missing = expected - actual
 
 print("Missing number:", missing)
+"""
+
+#palindrome
+
+def isPalindrome(x):
+
+    if x < 0:
+        return False
+
+    reverse = int(str(x)[::-1])
+
+    if x == reverse:
+        return True
+    else:
+        return False
+
+
+num = int(input("Enter a number: "))
+
+result = isPalindrome(num)
+
+print(result)
