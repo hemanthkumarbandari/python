@@ -374,3 +374,21 @@ if num == reverse:
     print("Pal")
 else:
     print("Pal")
+
+num = int(input("Enter:"))
+
+original = num
+reverse = 0
+
+if num < 0:
+    print ("non pal")
+else:
+    while num > 0:
+        digit = num%10
+        reverse = reverse * 10 + digit
+        num = num // 10
+    if original == reverse:
+        print("pal")
+    else:
+        print("npal")
+
