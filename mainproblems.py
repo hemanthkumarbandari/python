@@ -392,3 +392,12 @@ else:
     else:
         print("npal")
 
+
+num = int(input("Enter a number to check palindrome:"))
+
+reverse = int(str(num)[::-1])
+
+if num == reverse:
+    print("palindrome")
+else:
+    print("not palindoreme")
