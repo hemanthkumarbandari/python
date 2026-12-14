@@ -344,7 +344,7 @@ missing = expected - actual
 
 print("Missing number:", missing)
 """
-
+"""
 #palindrome
 
 def isPalindrome(x):
@@ -401,3 +401,13 @@ if num == reverse:
     print("palindrome")
 else:
     print("not palindoreme")
+    
+"""
+num = int(input("Enter:"))
+
+reverse = int(str(num)[::-1])
+
+if num == reverse:
+    print("pal")
+else:
+    print("not pal")
