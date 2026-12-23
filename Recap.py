@@ -1451,3 +1451,11 @@ class Student:
 s1 = Student("Hemanth", 21)
 
 s1.display()
+
+
+n = int(input("Enter a number: "))
+
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
