@@ -564,3 +564,16 @@ if temp == rev:
     print("Palindrome")
 else:
     print("Not Palindrome")
+
+
+s = input("Enter a sentence: ")
+
+words = s.split()
+
+biggest = words[0]
+
+for word in words:
+    if len(word) > len(biggest):
+        biggest = word
+
+print("Biggest word:", biggest)
